@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "BuildHybridAI Studio",
+  "version": "1.0.0",
+  "description": "Privacy-aware Hybrid AI Studio powered by Chrome Built-in AI (Gemini Nano) and Firebase AI Logic.",
+  "permissions": ["storage", "sidePanel"],
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "Open BuildHybridAI Studio"
+  },
+  "side_panel": {
+    "default_path": "index.html"
+  },
+  "icons": {
+    "128": "icon-128.png"
+  }
+}
